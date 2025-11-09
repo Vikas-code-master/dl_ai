@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.cmake/
+CMakeCache.txt
+CMakeFiles/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Model files (too large for git)
+*.pth
+*.gguf
+*.ggml
+*.bin
+*.safetensors
+models/
+*.ckpt
+
+# Logs
+*.log
+*.out
+app.log
+app.out
+
+# Environment variables
+.env
+.env.local
+
+# Data files
+data/
+*.tar.gz
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CUDA
+*.cubin
+*.ptx
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Test files
+test_images/
+*.jpeg
+*.jpg
+*.png
+
+# Training artifacts
+*.pth
+training_curves.png
+resnet18_cifar10.pth
+
